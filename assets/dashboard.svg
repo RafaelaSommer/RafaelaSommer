@@ -131,7 +131,7 @@
     font-family="Arial"
     font-weight="bold">
 
-    530
+    531
 
   </text>
 
@@ -164,7 +164,7 @@
     font-family="Arial"
     font-weight="bold">
 
-    11
+    12
 
   </text>
 
@@ -208,7 +208,7 @@
       <rect
         x="200"
         y="298"
-        width="208"
+        width="189.28"
         height="14"
         rx="7"
         fill="#ada17a"
@@ -221,7 +221,7 @@
         font-size="12"
         font-family="Arial">
 
-        40.0%
+        36.4%
 
       </text>
 
@@ -251,7 +251,7 @@
       <rect
         x="200"
         y="333"
-        width="156"
+        width="141.96"
         height="14"
         rx="7"
         fill="#fc1c63"
@@ -264,7 +264,7 @@
         font-size="12"
         font-family="Arial">
 
-        30.0%
+        27.3%
 
       </text>
 
@@ -294,7 +294,7 @@
       <rect
         x="200"
         y="368"
-        width="104"
+        width="141.96"
         height="14"
         rx="7"
         fill="#abff21"
@@ -307,7 +307,7 @@
         font-size="12"
         font-family="Arial">
 
-        20.0%
+        27.3%
 
       </text>
 
@@ -337,7 +337,7 @@
       <rect
         x="200"
         y="403"
-        width="52"
+        width="47.32"
         height="14"
         rx="7"
         fill="#c55415"
@@ -350,7 +350,7 @@
         font-size="12"
         font-family="Arial">
 
-        10.0%
+        9.1%
 
       </text>
 
